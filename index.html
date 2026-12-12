@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sathwik Pedapati — Software Engineer</title>
+    <meta
+      name="description"
+      content="The story of Sathwik Pedapati, a full-stack software engineer who builds web and Android apps. Told like a children’s storybook, with animated pictures, in light or dark mode."
+    />
+    <meta name="theme-color" content="#F7F3EA" />
+    <script>
+      // Apply the saved (or system) colour theme before the page paints.
+      try {
+        var t = localStorage.getItem('theme');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..600,0..100,0..1&family=JetBrains+Mono:wght@400;600&family=Anton&family=Noto+Sans+Telugu:wght@600&family=Noto+Sans+Devanagari:wght@600&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width: 640px; margin: 64px auto; padding: 0 24px; font-family: Georgia, serif; line-height: 1.6; color: #1b1a17">
+        <h1>Sathwik Pedapati</h1>
+        <p>Software Engineer: full-stack web and Android.</p>
+        <p>Software Engineer at Revidd (Aug 2026 – present; intern from Dec 2025), working on OTT search, reports, billing, infra, admin panel and delivery. B.Tech CSE, GMR Institute of Technology (CGPA 8.74).</p>
+        <p>
+          <a href="mailto:sathwikpedapati275@gmail.com">sathwikpedapati275@gmail.com</a> ·
+          <a href="https://www.linkedin.com/in/sathwik-pedapati">LinkedIn</a> ·
+          <a href="https://github.com/sathwikpedapati">GitHub</a> ·
+          <a href="/Sathwik-Pedapati-Resume.pdf">Resume (PDF)</a>
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
